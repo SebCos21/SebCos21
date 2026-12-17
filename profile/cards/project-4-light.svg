@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="196" viewBox="0 0 630 196" role="img">
+<style>
+text{font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+.t{fill:#0B1A2B}.t2{fill:#56677A}.ac{fill:#3A86D8}
+.p,.f,.fl,.dr{animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:ease-out;transform-box:fill-box;transform-origin:center}
+.p{animation-name:pop}.f{animation-name:fade}.fl{animation-name:flip}.dr{animation-name:drop}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}4%{opacity:1;transform:scale(1)}84%{opacity:1;transform:scale(1)}90%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0}5%{opacity:1}84%{opacity:1}90%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%{opacity:1;transform:scaleX(1)}84%{opacity:1;transform:scaleX(1)}90%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-80px)}6%{opacity:1;transform:translateY(0)}84%{opacity:1;transform:translateY(0)}90%,100%{opacity:0;transform:translateY(0)}}
+.d0{animation-delay:0.000s}.d1{animation-delay:0.075s}.d2{animation-delay:0.150s}.d3{animation-delay:0.225s}.d4{animation-delay:0.300s}.d5{animation-delay:0.375s}.d6{animation-delay:0.450s}.d7{animation-delay:0.525s}.d8{animation-delay:0.600s}.d9{animation-delay:0.675s}.d10{animation-delay:0.750s}.d11{animation-delay:0.825s}.d12{animation-delay:0.900s}.d13{animation-delay:0.975s}.d14{animation-delay:1.050s}.d15{animation-delay:1.125s}.d16{animation-delay:1.200s}.d17{animation-delay:1.275s}.d18{animation-delay:1.350s}.d19{animation-delay:1.425s}.d20{animation-delay:1.500s}.d21{animation-delay:1.575s}.d22{animation-delay:1.650s}.d23{animation-delay:1.725s}.d24{animation-delay:1.800s}.d25{animation-delay:1.875s}.d26{animation-delay:1.950s}.d27{animation-delay:2.025s}.d28{animation-delay:2.100s}.d29{animation-delay:2.175s}.d30{animation-delay:2.250s}.d31{animation-delay:2.325s}.d32{animation-delay:2.400s}.d33{animation-delay:2.475s}.d34{animation-delay:2.550s}.d35{animation-delay:2.625s}.d36{animation-delay:2.700s}.d37{animation-delay:2.775s}.d38{animation-delay:2.850s}.d39{animation-delay:2.925s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="628" height="194" rx="18" fill="#F4F8FC" stroke="#D3E0EE" stroke-width="2"/>
+<rect class="p d0" x="32" y="30" width="12" height="12" rx="3" fill="#7faee0"/><rect class="p d3" x="48" y="30" width="12" height="12" rx="3" fill="#4a8cd6"/><rect class="p d6" x="64" y="30" width="12" height="12" rx="3" fill="#286cbb"/><rect class="p d9" x="80" y="30" width="12" height="12" rx="3" fill="#1A4F8F"/><text class="f d6 t" x="32" y="80" font-size="22" font-weight="700">Calculos-en-Bash</text><text class="f d10 t2" x="32" y="112" font-size="15">Calculadora y entrenadora de operaciones en la terminal.</text><circle cx="38" cy="167" r="6" fill="#89E051"/><text class="t2" x="50" y="172" font-size="14">Shell</text><rect x="110" y="155" width="52" height="24" rx="12" fill="#c8dbf1"/><text class="t" x="136" y="172" font-size="13" text-anchor="middle">bash</text><rect x="170" y="155" width="44" height="24" rx="12" fill="#c8dbf1"/><text class="t" x="192" y="172" font-size="13" text-anchor="middle">CLI</text>
+
+</svg>
