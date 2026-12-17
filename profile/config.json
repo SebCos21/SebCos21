@@ -1,0 +1,29 @@
+{
+  "username": "SebCos21",
+  "headerName": "SEBAS",
+  "fullName": "Sebastian Cosme",
+  "role": "Estudiante de Ingeniería de Sistemas · backend, datos e IA",
+  "location": "Cali, Colombia",
+  "about": [
+    { "message": "construyendo FastEat, delivery con IA en Next.js y Nest.js", "date": "ahora" },
+    { "message": "CI/CD con Jenkins y Docker, rollback y métricas en Grafana (CircleGuard)", "date": "2026" },
+    { "message": "detector de phishing y smishing en tiempo real con Flask, GCP y Ollama", "date": "Icesi" },
+    { "message": "clasificador de frutas con CNN: 92% de precisión en el tipo de fruta", "date": "Icesi" },
+    { "message": "init: Ingeniería de Sistemas en la Universidad Icesi", "date": "2023" }
+  ],
+  "stack": [
+    "Python", "Java", "JavaScript", "Next.js", "Node.js", "Nest.js", "Flask", "PostgreSQL",
+    "MongoDB", "GCP", "Ollama", "Power BI", "Git", "Docker", "Jenkins", "Jira"
+  ],
+  "projects": [
+    { "name": "easy-agents", "url": "https://github.com/SebCos21/easy-agents", "description": "Tu lista de skills organizada, con una sección para crear agentes.", "language": "TypeScript", "tags": ["agentes", "IA"] },
+    { "name": "BIFFY-MVP", "url": "https://github.com/SebCos21/BIFFY-MVP", "description": "MVP de una app de delivery con IA y fechas de entrega.", "language": null, "tags": ["delivery", "IA", "MVP"] },
+    { "name": "NextJs_practice", "url": "https://github.com/SebCos21/NextJs_practice", "description": "Práctica de los fundamentos de Next.js.", "language": "TypeScript", "tags": ["Next.js", "web"] },
+    { "name": "Calculos-en-Bash", "url": "https://github.com/SebCos21/Calculos-en-Bash", "description": "Calculadora y entrenadora de operaciones en la terminal.", "language": "Shell", "tags": ["bash", "CLI"] }
+  ],
+  "links": [
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/sebastian-cosme-benitez-3004a1199/" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/SebCos21" },
+    { "label": "YouTube", "icon": "youtube", "url": "https://youtu.be/plnb_pWbmVQ" }
+  ]
+}
