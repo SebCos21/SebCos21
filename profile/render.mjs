@@ -424,7 +424,7 @@ await both('footer', footer);
 
 const pic = (name, alt, width = '100%') => `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img src="profile/cards/${name}-light.svg" width="${width}" alt="${esc(alt)}"></picture>`;
 const link = (url, inner) => `<a href="${esc(url)}">${inner}</a>`;
-const lw = config.links.length >= 4 ? '23%' : '31%';
+const lw = config.links.length >= 4 ? '23%' : config.links.length === 2 ? '49%' : '31%';
 const readme = `<!-- Generado por profile/render.mjs. Edita profile/config.json, no este archivo. -->
 <div align="center">
 
@@ -440,7 +440,7 @@ ${pic('streak', 'Contribuciones del último año y racha')}
 
 ${pic('projects', 'Proyectos')}
 
-${config.projects.slice(0, 4).map((p, i) => link(p.url, pic(`project-${i + 1}`, `${p.name}: ${p.description}`, '49%'))).join(' ')}
+${config.projects.slice(0, 4).map((p, i) => { const im = pic(`project-${i + 1}`, `${p.name}: ${p.description}`, '49%'); return p.url ? link(p.url, im) : im; }).join(' ')}
 
 ${config.links.slice(0, 4).map((l, i) => link(l.url, pic(`link-${i + 1}`, l.label, lw))).join(' ')}
 

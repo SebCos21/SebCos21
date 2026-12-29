@@ -2,28 +2,101 @@
   "username": "SebCos21",
   "headerName": "SEBAS",
   "fullName": "Sebastian Cosme",
-  "role": "Estudiante de Ingeniería de Sistemas · backend, datos e IA",
+  "role": "Estudiante de Ingeniería de Sistemas · IA y machine learning",
   "location": "Cali, Colombia",
   "about": [
-    { "message": "construyendo FastEat, delivery con IA en Next.js y Nest.js", "date": "ahora" },
-    { "message": "CI/CD con Jenkins y Docker, rollback y métricas en Grafana (CircleGuard)", "date": "2026" },
-    { "message": "detector de phishing y smishing en tiempo real con Flask, GCP y Ollama", "date": "Icesi" },
-    { "message": "clasificador de frutas con CNN: 92% de precisión en el tipo de fruta", "date": "Icesi" },
-    { "message": "init: Ingeniería de Sistemas en la Universidad Icesi", "date": "2023" }
+    {
+      "message": "DengueReady: pronóstico de dengue con LightGBM y datos de SIVIGILA",
+      "date": "dic 2026"
+    },
+    {
+      "message": "capas medallón Bronze → Silver → Gold: daños del sismo de Cali",
+      "date": "nov 2026"
+    },
+    {
+      "message": "clasificador de frutas con CNN: 92% de precisión en el tipo de fruta",
+      "date": "Icesi"
+    },
+    {
+      "message": "redes profundas, transformers y CRISP-DM; IA generativa con Ollama",
+      "date": "2026"
+    },
+    {
+      "message": "init: Ingeniería de Sistemas en la Universidad Icesi",
+      "date": "2023"
+    }
   ],
   "stack": [
-    "Python", "Java", "JavaScript", "Next.js", "Node.js", "Nest.js", "Flask", "PostgreSQL",
-    "MongoDB", "GCP", "Ollama", "Power BI", "Git", "Docker", "Jenkins", "Jira"
+    "Python",
+    "LightGBM",
+    "Deep Learning",
+    "Transformers",
+    "CRISP-DM",
+    "SQL",
+    "Ollama",
+    "Gemini",
+    "GCP",
+    "Flask",
+    "Power BI",
+    "PostgreSQL",
+    "MongoDB",
+    "Delta Lake",
+    "Java",
+    "Git"
   ],
   "projects": [
-    { "name": "easy-agents", "url": "https://github.com/SebCos21/easy-agents", "description": "Tu lista de skills organizada, con una sección para crear agentes.", "language": "TypeScript", "tags": ["agentes", "IA"] },
-    { "name": "BIFFY-MVP", "url": "https://github.com/SebCos21/BIFFY-MVP", "description": "MVP de una app de delivery con IA y fechas de entrega.", "language": null, "tags": ["delivery", "IA", "MVP"] },
-    { "name": "NextJs_practice", "url": "https://github.com/SebCos21/NextJs_practice", "description": "Práctica de los fundamentos de Next.js.", "language": "TypeScript", "tags": ["Next.js", "web"] },
-    { "name": "Calculos-en-Bash", "url": "https://github.com/SebCos21/Calculos-en-Bash", "description": "Calculadora y entrenadora de operaciones en la terminal.", "language": "Shell", "tags": ["bash", "CLI"] }
+    {
+      "name": "DengueReady",
+      "url": null,
+      "description": "Pronóstico mensual de casos de dengue con LightGBM y mapa de hospitales. Repo privado.",
+      "language": "Python",
+      "tags": [
+        "LightGBM",
+        "datos",
+        "IA"
+      ]
+    },
+    {
+      "name": "Sismo de Cali",
+      "url": null,
+      "description": "Capas medallón con datos satelitales de 5.146 edificios tras el sismo. Repo privado.",
+      "language": null,
+      "tags": [
+        "medallón",
+        "datos"
+      ]
+    },
+    {
+      "name": "Clasificador de frutas",
+      "url": null,
+      "description": "Visión por computador con CNN, SVM y Random Forest: 92% de precisión.",
+      "language": "Python",
+      "tags": [
+        "CNN",
+        "visión"
+      ]
+    },
+    {
+      "name": "easy-agents",
+      "url": "https://github.com/SebCos21/easy-agents",
+      "description": "Tu lista de skills organizada, con una sección para crear agentes.",
+      "language": "TypeScript",
+      "tags": [
+        "agentes",
+        "IA"
+      ]
+    }
   ],
   "links": [
-    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/sebastian-cosme-benitez-3004a1199/" },
-    { "label": "GitHub", "icon": "github", "url": "https://github.com/SebCos21" },
-    { "label": "YouTube", "icon": "youtube", "url": "https://youtu.be/plnb_pWbmVQ" }
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/sebastian-cosme-benitez-3004a1199/"
+    },
+    {
+      "label": "YouTube",
+      "icon": "youtube",
+      "url": "https://youtu.be/plnb_pWbmVQ"
+    }
   ]
 }
